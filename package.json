@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "echo \"Build is disabled\" && exit 1",
     "preview": "vite preview"
   },
   "dependencies": {
