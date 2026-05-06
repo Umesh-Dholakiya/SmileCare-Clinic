@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "echo \"Build is disabled\" && exit 1",
+    "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
     "@popperjs/core": "^2.11.8",
     "bootstrap": "^5.3.3",
+    "framer-motion": "^12.38.0",
     "react": "^18.2.0",
     "react-bootstrap": "^2.10.2",
     "react-dom": "^18.2.0",
@@ -18,7 +19,10 @@
     "react-router-dom": "^6.23.0"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.4",
     "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.5.0",
+    "tailwindcss": "^4.2.4",
     "vite": "^5.2.0"
   }
 }
